@@ -5,7 +5,7 @@
   "framework": "Astro",
   "runtime": "static",
   "tagline": "Zero-JS static portfolio & writing site built with Astro",
-  "description": "Fast, content-focused Astro 5 starter ideal for personal sites, portfolios, and documentation.",
+  "description": "Fast, content-focused Astro 7 starter ideal for personal sites, portfolios, and documentation.",
   "installCommand": "npm install",
   "buildCommand": "npm run build",
   "outputDir": "dist",

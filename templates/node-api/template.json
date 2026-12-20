@@ -1,0 +1,14 @@
+{
+  "slug": "node-api",
+  "name": "Node.js HTTP API",
+  "category": "backend",
+  "framework": "Node.js",
+  "runtime": "containers",
+  "tagline": "A small JSON service with a health endpoint",
+  "description": "Dependency-free Node.js server for Weond Engines. Run npm start with port 3000 and check /healthz.",
+  "installCommand": "npm install",
+  "buildCommand": "npm run build",
+  "outputDir": ".",
+  "tags": ["Node.js", "API", "Containers"],
+  "envVars": []
+}

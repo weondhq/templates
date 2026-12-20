@@ -1,16 +1,5 @@
-# Next.js App Starter
+# Next.js static export
 
-Created from the official **Weond** starter template.
+Run `npm install` and `npm run dev` with Node.js 22. Edit `app/page.tsx`. Run `npm run build` then `npm start` to preview the files in `out`.
 
-## Local Development
-
-```bash
-npm install
-npm run dev
-```
-
-## Production Build
-
-```bash
-npm run build
-```
+In Weond Pages, build with `npm run build` and publish `out`. The export in `next.config.mjs` is for static routes. Use Engines and remove the export setting for request-time rendering.

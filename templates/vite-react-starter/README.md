@@ -1,16 +1,5 @@
-# Vite + React Starter
+# React with Vite
 
-Created from the official **Weond** starter template.
+Use Node.js 22. Run `npm install` and `npm run dev`. Edit `src/App.tsx`. Run `npm run build` and `npm run preview`, then click the counter to verify React loaded.
 
-## Local Development
-
-```bash
-npm install
-npm run dev
-```
-
-## Production Build
-
-```bash
-npm run build
-```
+Import this folder in Weond Pages. Build with `npm run build` and publish `dist`. Keep private credentials on a server. Vite bundles variables prefixed with `VITE_` into the browser app.

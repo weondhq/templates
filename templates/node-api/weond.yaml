@@ -1,0 +1,8 @@
+version: "1"
+name: Node API
+cfMode: containers
+installCommand: npm install
+buildCommand: npm run build
+startCommand: npm start
+port: 3000
+healthcheckPath: /healthz
