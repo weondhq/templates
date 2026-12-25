@@ -4,11 +4,15 @@
   "category": "backend",
   "framework": "Node.js",
   "runtime": "containers",
-  "tagline": "A small JSON service with a health endpoint",
+  "tagline": "A small JSON service with a health check and a built-in reference page",
   "description": "Dependency-free Node.js server for Weond Engines. Run npm start with port 3000 and check /healthz.",
   "installCommand": "npm install",
   "buildCommand": "npm run build",
   "outputDir": ".",
-  "tags": ["Node.js", "API", "Containers"],
+  "tags": [
+    "Node.js",
+    "API",
+    "Containers"
+  ],
   "envVars": []
 }

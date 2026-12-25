@@ -1,5 +1,15 @@
-# React with Vite
+# Orders and inventory console (Vite + React)
 
-Use Node.js 22. Run `npm install` and `npm run dev`. Edit `src/App.tsx`. Run `npm run build` and `npm run preview`, then click the counter to verify React loaded.
+A working internal tool: filter and search orders, open one, move it to the next step and check stock levels.
+React 19, TypeScript and Vite.
 
-Import this folder in Weond Pages. Build with `npm run build` and publish `dist`. Keep private credentials on a server. Vite bundles variables prefixed with `VITE_` into the browser app.
+```bash
+npm install
+npm run dev
+```
+
+- Sample records are in `src/data.ts`. Replace them with calls to your API.
+- Screens are in `src/components/`. Colours and layout are in `src/index.css`.
+- Changes are kept in memory only and reset when the page reloads.
+
+Deploy on Weond with `npm run build` and `dist` as the output directory.

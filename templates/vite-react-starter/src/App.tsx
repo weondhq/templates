@@ -1,25 +1,29 @@
 import { useState } from 'react';
+import { Inventory } from './components/Inventory';
+import { Orders } from './components/Orders';
+
+const views = { orders: 'Orders', inventory: 'Inventory' } as const;
 
 export function App() {
-  const [count, setCount] = useState(0);
+  const [view, setView] = useState<keyof typeof views>('orders');
 
   return (
-    <main className="page">
-      <div className="card">
-        <p className="kicker">[ deployed on weond ]</p>
-        <h1>Vite + React Starter</h1>
-        <p className="lead">
-          Edit <code>src/App.tsx</code> and push to GitHub to trigger an automatic deployment.
-        </p>
-        <div className="actions">
-          <button type="button" onClick={() => setCount((c) => c + 1)}>
-            Counter: {count}
-          </button>
-          <a href="https://weond.com/docs" target="_blank" rel="noreferrer">
-            Read Docs ↗
-          </a>
-        </div>
-      </div>
-    </main>
+    <>
+      <header className="appbar">
+        <span className="brand">Stockroom</span>
+        <nav aria-label="Main">
+          {(Object.keys(views) as (keyof typeof views)[]).map((key) => (
+            <button key={key} type="button" aria-current={view === key ? 'page' : undefined} onClick={() => setView(key)}>
+              {views[key]}
+            </button>
+          ))}
+        </nav>
+        <span className="sample">Sample data</span>
+      </header>
+      <main>
+        <h1>{views[view]}</h1>
+        {view === 'orders' ? <Orders /> : <Inventory />}
+      </main>
+    </>
   );
 }

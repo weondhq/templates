@@ -1,5 +1,14 @@
-# Astro portfolio
+# Portfolio and writing (Astro)
 
-Use Node.js 22.23.4 or newer. Run `npm install` and `npm run dev`, then edit `src/pages/index.astro`. Run `npm run build` and `npm run preview` to verify the production output.
+A personal site with a selected-work list and Markdown writing. Static output, no client JavaScript, light and dark.
 
-Import this folder in Weond Pages. Build with `npm run build` and publish `dist`. The site is static and needs no server adapter.
+```bash
+npm install
+npm run dev
+```
+
+- Projects: the `work` list in `src/pages/index.astro`.
+- Posts: add a Markdown file to `src/pages/writing/` with `title`, `date` and `summary`.
+- Deniz Aral and the projects are placeholders. Replace them before publishing.
+
+Deploy on Weond with `npm run build` and `dist` as the output directory.

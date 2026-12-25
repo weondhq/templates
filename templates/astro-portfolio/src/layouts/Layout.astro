@@ -1,0 +1,39 @@
+---
+import '@fontsource-variable/newsreader';
+import '@fontsource-variable/newsreader/wght-italic.css';
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+  </head>
+  <body>
+    <header class="top">
+      <a href="/">Deniz Aral</a>
+      <nav aria-label="Main">
+        <a href="/#work">Work</a>
+        <a href="/#writing">Writing</a>
+        <a href="mailto:hello@example.com">Email</a>
+      </nav>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer>
+      <span>© Deniz Aral</span>
+      <a href="https://weond.com">Hosted on Weond</a>
+    </footer>
+  </body>
+</html>

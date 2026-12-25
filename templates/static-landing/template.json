@@ -1,15 +1,19 @@
 {
   "slug": "static-landing",
-  "name": "Static Edge Landing",
+  "name": "Studio Website",
   "category": "static",
   "framework": "Static HTML",
   "runtime": "static",
-  "tagline": "Zero-build HTML, CSS & JS landing page for instant edge deploys",
-  "description": "Ultra-lightweight static site with zero dependencies and instant sub-second deploys on Weond.",
+  "tagline": "A company site with services, work list and contact, in plain HTML and CSS",
+  "description": "One-page site for a studio or consultancy. No dependencies and no build step: edit the HTML and push.",
   "installCommand": "",
   "buildCommand": "",
   "outputDir": ".",
-  "tags": ["HTML", "CSS", "Zero-Build"],
+  "tags": [
+    "HTML",
+    "CSS",
+    "Zero-Build"
+  ],
   "recommendedPlugins": [],
   "envVars": []
 }

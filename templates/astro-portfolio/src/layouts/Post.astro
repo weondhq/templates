@@ -1,0 +1,18 @@
+---
+import Layout from './Layout.astro';
+
+const { frontmatter } = Astro.props;
+const published = new Date(frontmatter.date).toLocaleDateString('en-GB', {
+  day: 'numeric',
+  month: 'long',
+  year: 'numeric',
+});
+---
+
+<Layout title={`${frontmatter.title} — Deniz Aral`} description={frontmatter.summary}>
+  <article class="post">
+    <h1>{frontmatter.title}</h1>
+    <p class="meta"><time datetime={new Date(frontmatter.date).toISOString()}>{published}</time></p>
+    <slot />
+  </article>
+</Layout>

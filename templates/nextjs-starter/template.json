@@ -1,15 +1,23 @@
 {
   "slug": "nextjs-starter",
-  "name": "Next.js App Starter",
+  "name": "Product Website",
   "category": "static",
   "framework": "Next.js",
   "runtime": "static",
-  "tagline": "Next.js 16 App Router with static export & TypeScript",
-  "description": "Clean Next.js App Router starter preconfigured for fast static edge delivery on Weond.",
+  "tagline": "Marketing site with a schedule board and pricing page, on Next.js",
+  "description": "Two-page software product site: hero, features and pricing. Next.js App Router with TypeScript and static export.",
   "installCommand": "npm install",
   "buildCommand": "npm run build",
   "outputDir": "out",
-  "tags": ["Next.js", "React", "TypeScript"],
-  "recommendedPlugins": ["supabase", "upstash-redis", "resend"],
+  "tags": [
+    "Next.js",
+    "React",
+    "TypeScript"
+  ],
+  "recommendedPlugins": [
+    "supabase",
+    "upstash-redis",
+    "resend"
+  ],
   "envVars": []
 }

@@ -3,23 +3,129 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Static Landing on Weond</title>
+    <title>Meridian Studio — Architecture and structural engineering</title>
+    <meta
+      name="description"
+      content="Architecture and structural engineering for homes, workplaces and public buildings."
+    />
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
-    <main class="shell">
-      <section class="card">
-        <p class="kicker">[ deployed on weond ]</p>
-        <h1>Static Edge Landing</h1>
-        <p class="lead">
-          Zero dependencies, zero build step. Edit <code>index.html</code> and push to GitHub to deploy globally.
-        </p>
-        <div class="actions">
-          <a class="btn primary" href="https://weond.com/docs" target="_blank" rel="noreferrer">
-            Documentation ↗
-          </a>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="masthead wrap">
+      <a class="brand" href="./">Meridian Studio</a>
+      <nav aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a class="button" href="#contact">Start a project</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero wrap">
+        <div>
+          <h1>Buildings that are drawn carefully and built as drawn.</h1>
+          <p class="lead">
+            We design and engineer homes, workplaces and public buildings, and stay on site until the last snag is
+            closed.
+          </p>
+          <div class="actions">
+            <a class="button" href="#contact">Book a first meeting</a>
+            <a class="button quiet" href="#work">See recent work</a>
+          </div>
+        </div>
+
+        <figure class="drawing">
+          <svg viewBox="0 0 520 380" role="img" aria-labelledby="drawing-title">
+            <title id="drawing-title">Front elevation of a two storey timber library</title>
+            <g class="grid" aria-hidden="true">
+              <path d="M70 40V330M170 40V330M270 40V330M370 40V330M470 40V330" />
+            </g>
+            <g class="lines">
+              <path d="M40 310H500" class="ground" />
+              <path d="M70 310V150L270 62L470 150V310" />
+              <path d="M54 157L270 62L486 157" />
+              <path d="M70 224H470" />
+              <path d="M96 310V250H146V310M192 310V246H348V310M394 310V250H444V310" />
+              <path d="M231 246V310M270 246V310M309 246V310" />
+              <path d="M96 168H146V204H96ZM192 168H348V204H192ZM394 168H444V204H394Z" />
+              <path d="M231 168V204M270 168V204M309 168V204M121 168V204M419 168V204" />
+              <circle cx="270" cy="122" r="17" />
+            </g>
+            <g class="dimension">
+              <path d="M70 346H470M70 338V354M270 338V354M470 338V354" />
+              <path d="M22 62V310M14 62H30M14 224H30M14 310H30" />
+              <text x="170" y="368">8 000</text>
+              <text x="370" y="368">8 000</text>
+              <text transform="translate(12 272) rotate(-90)">3 400</text>
+              <text transform="translate(12 145) rotate(-90)">6 300</text>
+            </g>
+          </svg>
+          <figcaption>Branch library, front elevation. Dimensions in millimetres.</figcaption>
+        </figure>
+      </section>
+
+      <section id="services" class="wrap section">
+        <h2>What we do</h2>
+        <div class="columns">
+          <article>
+            <h3>Architecture</h3>
+            <p>Feasibility, concept design, planning applications and construction drawings.</p>
+          </article>
+          <article>
+            <h3>Structural engineering</h3>
+            <p>Timber, steel and concrete frames, retrofit assessments and seismic strengthening.</p>
+          </article>
+          <article>
+            <h3>Site supervision</h3>
+            <p>Tender review, weekly inspections, change control and handover documentation.</p>
+          </article>
         </div>
       </section>
+
+      <section id="work" class="wrap section">
+        <h2>Recent work</h2>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr><th>Project</th><th>Location</th><th>Scope</th><th>Year</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Branch library</td><td>Eastgate</td><td>Architecture and structure</td><td>2026</td></tr>
+              <tr><td>Warehouse conversion</td><td>Harbour Quarter</td><td>Seismic retrofit</td><td>2025</td></tr>
+              <tr><td>Courtyard housing, 18 homes</td><td>Mill Lane</td><td>Architecture</td><td>2025</td></tr>
+              <tr><td>Primary school extension</td><td>Northfield</td><td>Structure and supervision</td><td>2024</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="process" class="wrap section">
+        <h2>How a project runs</h2>
+        <ol class="steps">
+          <li><h3>Survey</h3><p>We measure the site, read the constraints and agree the brief and budget.</p></li>
+          <li><h3>Design</h3><p>Two or three options, then one developed scheme with costed structure.</p></li>
+          <li><h3>Approval</h3><p>We prepare and submit the planning and building control packages.</p></li>
+          <li><h3>Build</h3><p>Drawings for the contractor and regular visits until handover.</p></li>
+        </ol>
+      </section>
     </main>
+
+    <footer id="contact" class="contact">
+      <div class="wrap">
+        <div>
+          <h2>Tell us about your site.</h2>
+          <p>A first meeting takes forty minutes. Bring photos and any old drawings you have.</p>
+        </div>
+        <address>
+          <a href="mailto:hello@example.com">hello@example.com</a>
+          <span>+00 000 000 00 00</span>
+          <span>Studio 4, 12 Example Street</span>
+        </address>
+        <p class="colophon">© Meridian Studio. Hosted on <a href="https://weond.com">Weond</a>.</p>
+      </div>
+    </footer>
   </body>
 </html>

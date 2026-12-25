@@ -1,15 +1,21 @@
 {
   "slug": "astro-portfolio",
-  "name": "Astro Portfolio",
+  "name": "Portfolio and Writing",
   "category": "frontend",
   "framework": "Astro",
   "runtime": "static",
-  "tagline": "Zero-JS static portfolio & writing site built with Astro",
-  "description": "Fast, content-focused Astro 7 starter ideal for personal sites, portfolios, and documentation.",
+  "tagline": "Personal site with a work list and Markdown posts, built with Astro",
+  "description": "A typographic portfolio with selected work and writing. Static, no client JavaScript, light and dark.",
   "installCommand": "npm install",
   "buildCommand": "npm run build",
   "outputDir": "dist",
-  "tags": ["Astro", "Static", "Portfolio"],
-  "recommendedPlugins": ["resend"],
+  "tags": [
+    "Astro",
+    "Static",
+    "Portfolio"
+  ],
+  "recommendedPlugins": [
+    "resend"
+  ],
   "envVars": []
 }

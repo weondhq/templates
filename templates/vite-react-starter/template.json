@@ -1,15 +1,22 @@
 {
   "slug": "vite-react-starter",
-  "name": "Vite + React Starter",
+  "name": "Orders Console",
   "category": "frontend",
   "framework": "Vite",
   "runtime": "static",
-  "tagline": "Fast React 19 + TypeScript SPA powered by Vite",
-  "description": "Minimal, production-ready Vite + React + TypeScript starter with zero-config edge deployment on Weond.",
+  "tagline": "Internal tool with orders, search, filters and stock levels, in React",
+  "description": "A working admin-style app with sample data: order table, detail panel and inventory view. Vite, React and TypeScript.",
   "installCommand": "npm install",
   "buildCommand": "npm run build",
   "outputDir": "dist",
-  "tags": ["Vite", "React", "TypeScript"],
-  "recommendedPlugins": ["supabase", "sentry"],
+  "tags": [
+    "Vite",
+    "React",
+    "TypeScript"
+  ],
+  "recommendedPlugins": [
+    "supabase",
+    "sentry"
+  ],
   "envVars": []
 }

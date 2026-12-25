@@ -6,7 +6,7 @@
   "engines": { "node": ">=22" },
   "scripts": {
     "dev": "node --watch server.js",
-    "build": "node --check server.js",
+    "build": "node --check server.js && node --check docs.js",
     "start": "node server.js"
   }
 }

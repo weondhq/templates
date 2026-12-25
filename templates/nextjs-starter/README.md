@@ -1,5 +1,15 @@
-# Next.js static export
+# Product website (Next.js)
 
-Run `npm install` and `npm run dev` with Node.js 22. Edit `app/page.tsx`. Run `npm run build` then `npm start` to preview the files in `out`.
+A two-page marketing site for a software product: a home page with a day-schedule board and a pricing page.
+Next.js App Router, TypeScript, static export.
 
-In Weond Pages, build with `npm run build` and publish `out`. The export in `next.config.mjs` is for static routes. Use Engines and remove the export setting for request-time rendering.
+```bash
+npm install
+npm run dev
+```
+
+- Home page: `app/page.tsx`. Schedule board: `app/components/DayBoard.tsx`.
+- Pricing: `app/pricing/page.tsx`. Colours and type: `app/globals.css`.
+- Roundsheet, its prices and contact address are placeholders. Replace them before publishing.
+
+Deploy on Weond with `npm run build` and `out` as the output directory.
