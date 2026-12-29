@@ -1,3 +1,5 @@
+<a href="https://weond.com"><img align="right" src="https://weond.com/brand/badge/runs-on-weond-dark.svg" alt="Runs on Weond"></a>
+
 # Weond starters
 
 Choose a folder, copy it into a new Git repository and import the repository in Weond. To deploy directly from a fork, select the folder in the first column as the project root.
